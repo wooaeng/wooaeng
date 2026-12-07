@@ -19,7 +19,7 @@
 ## 📂 Projects
 
 ### ✈️ Triver: LLM 기반 초개인화 K-Culture 여행 에이전트
-`PM` · 4인 팀 · 2026.02 ~ 03 (8주) · 🔗 [triver-s.com](https://triver-s.com/) · [Repository](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN21-FINAL-2Team)
+`PM` · 4인 팀 · 2026.02 ~ 03 (8주) · 🔗 [(만료)triver-s.com](https://triver-s.com/) · [Repository](https://github.com/SKNETWORKS-FAMILY-AICAMP/SKN21-FINAL-2Team)
 
 **🔍 Problem**
 방한 외국인은 여행 하나를 준비하려고 앱을 4개 이상 오가야 하고, 국내 앱은 대부분 다국어를 지원하지 않습니다. 팝업스토어처럼 금방 바뀌는 정보는 찾기가 더 어렵습니다.
